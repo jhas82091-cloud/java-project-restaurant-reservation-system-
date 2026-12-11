@@ -6,8 +6,8 @@ The restaurant admin manages the tables and confirms or cancels reservations.
 
 Course: Object Oriented Programming & Java Lab (PCC-CS593), Individual Mini-Project, 2026-27
 
-- Name: ______________________
-- University Roll No.: ______________________
+- Name: ____surajkumar jha__________________
+- University Roll No.: _______12130824016_______________
 
 ## Features
 
@@ -90,7 +90,7 @@ An admin account and six sample tables are created on the first start (demo data
 
 | Role     | Email          | Password |
 |----------|----------------|----------|
-| Admin    | admin@rtrs.com | admin123 |
+| Admin    | ************************* |
 | Customer | use "Register" on the login screen | |
 
 To start again from scratch, close the program and delete `restaurant.db`.
